@@ -1,0 +1,9 @@
+# Proprietary native runtime - never commit real binaries.
+bin/runtime/*.dll
+bin/runtime/*.addon64
+bin/runtime/ReShade.log
+__pycache__/
+*.pyc
+logs/
+outputs/
+jobs/

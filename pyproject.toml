@@ -1,0 +1,6 @@
+[project]
+name = "comfyui-dlss5-neural"
+version = "1.0.0"
+description = "DLSS 5 Neural Rendering (feature 18) frames-only nodes for ComfyUI. VHS Video Combine owns encoding/muxing."
+requires-python = ">=3.10"
+dependencies = ["numpy", "opencv-python"]

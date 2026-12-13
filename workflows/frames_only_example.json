@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {"id": 1, "type": "LoadImage", "title": "Load Image"},
+    {"id": 2, "type": "DLSS5_Neural_Image", "title": "DLSS5 Neural Image"},
+    {"id": 3, "type": "SaveImage", "title": "Save Image"},
+    {"id": 4, "type": "VHS_LoadVideo", "title": "VHS Load Video"},
+    {"id": 5, "type": "DLSS5_Neural_Video", "title": "DLSS5 Neural Video"},
+    {"id": 6, "type": "VHS_VideoCombine", "title": "VHS Video Combine"}
+  ],
+  "links": [
+    ["1:IMAGE", "2:image"],
+    ["2:image", "3:images"],
+    ["4:IMAGE", "5:images"],
+    ["5:images", "6:images"]
+  ],
+  "note": "Build image and video chains separately. DLSS5 nodes are frames-only; VHS Video Combine owns encoding/muxing. Import manually: LoadImage->DLSS5_Neural_Image->SaveImage, and VHS_LoadVideo->DLSS5_Neural_Video->VHS_VideoCombine."
+}
